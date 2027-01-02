@@ -1,0 +1,78 @@
+#main-header{
+    background-color: purple;
+    text-align: center;
+    margin: auto;
+    padding: 10px;
+    border-bottom: black solid 15px;
+    border-top: black solid 12px;
+    border-radius: 12px;
+    font-size: x-large;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    word-spacing: 1em;
+    font-weight: 800;
+    font-style: italic;
+}
+
+#p1{
+    background: cadetblue;
+    text-justify: auto;
+    font-size: large;
+    font-style: italic;
+}
+
+#h2{
+    background: red;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+}
+
+.List{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: medium;
+    text-decoration: underline;
+    list-style: none;
+    font-style: italic;
+    font-size: large;
+}
+
+.Heading{
+    text-align: center;
+    background-color: blueviolet;;
+}
+
+.Paragraph{
+    font-size: x-large;
+}
+
+#Table-row{
+    background-color: black;
+}
+
+#Table-head{
+    background-color: blue;
+    text-align: center;
+    border: red solid 3px;
+}
+
+#Table-down{
+    background-color: blue;
+    border: red solid 3px;
+}
+
+#Links{
+    color: black;
+}
+
+#Links:hover{
+    background-color: red;
+}
+
+#main-footer{
+    text-align: center;
+    background: yellow;
+    font-size: x-large;
+    font-weight: 800;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
